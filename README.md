@@ -1,3 +1,5 @@
+> **Déménagé le 12/12/2026** : ce pack vit désormais dans le dépôt privé `gerer-son-entreprise`, système `crm`. Ce dépôt est archivé (lecture seule).
+
 # HubSpot CRM Toolkit : plugin Claude Code
 
 Une boîte à outils de compétences Claude Code pour **auditer, diagnostiquer et piloter un portail HubSpot**, pensée pour les agences et les RevOps qui vivent dans le CRM d'un client. **10 compétences.**
